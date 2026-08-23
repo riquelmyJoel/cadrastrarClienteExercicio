@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="jakarta.faces.html">
+
+<h:head>
+    <title>Cadastro de Clientes</title>
+</h:head>
+
+<h:body>
+
+    <h1>Cadastro de Cliente</h1>
+
+    <h:form>
+
+        <h:panelGrid columns="2">
+
+            <h:outputLabel value="Nome:"/>
+            <h:inputText value="#{clienteController.cliente.nome}"
+                         required="true"/>
+
+            <h:outputLabel value="CPF:"/>
+            <h:inputText value="#{clienteController.cliente.cpf}"
+                         required="true"/>
+
+            <h:outputLabel value="E-mail:"/>
+            <h:inputText value="#{clienteController.cliente.email}"
+                         required="true"/>
+
+        </h:panelGrid>
+
+        <br/>
+
+        <h:commandButton value="Cadastrar"
+                         action="#{clienteController.cadastrar}"/>
+
+    </h:form>
+
+</h:body>
+
+</html>
